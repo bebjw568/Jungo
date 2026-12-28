@@ -1,0 +1,6 @@
+{
+  "name": "Jungo",
+  "description": "Authentic Jungo card game with physics drag-and-drop animations, 3D flips, and synthesized card sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
